@@ -3,7 +3,7 @@ title: "Progate の演習環境はブラウザーの中の自作 OS で動いて
 emoji: "🖥️"
 type: "tech"
 topics: ["webassembly", "wasm", "linux", "typescript", "progate"]
-published: false
+published: true
 publication_name: "progate"
 ---
 
