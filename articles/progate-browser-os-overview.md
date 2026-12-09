@@ -40,10 +40,6 @@ mosya はその後、Progate に譲渡しました。ここで育てた「ブラ
 
 https://zenn.dev/steelydylan/articles/mosya-development
 
-React や TypeScript の演習を作るために、ブラウザーの中でコードをコンパイルして動かすツールも作りました。
-
-https://zenn.dev/steelydylan/articles/browser-bundler
-
 ### Service Worker をサーバーに見立てる
 
 mosya で React などの演習を作るなかで、プレビューに出すページをどこから配るかという問題が出てきました。そこで、Service Worker をサーバーに見立てることにしました。プレビューからのリクエストを Service Worker が受け取り、レスポンスを返します。ブラウザーの中に「サーバー」がいるように見せるわけです。
