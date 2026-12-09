@@ -166,8 +166,8 @@ BrowserOS には Linux と同じく `/dev/fb0`（フレームバッファー）�
 
 つまり、ブラウザーの中でもう 1 つのブラウザーが動き、その中で学習者の Web アプリが表示されています。
 
-![OS の中のブラウザー FireDog で progate.com を開いたところ](/images/progate-browser-os-overview/firedog.jpg)
-*開発中のデスクトップで、OS の中で動くブラウザー FireDog を開いたところ。この窓も含めて、画面全体が 1 枚の canvas です*
+![OS の中のブラウザーで progate.com を開いたところ](/images/progate-browser-os-overview/firedog.jpg)
+*開発中のデスクトップで、OS の中で動くブラウザーを開いたところ。この窓も含めて、画面全体が 1 枚の canvas です*
 
 ## OS にしたから、GUI を伴う演習もできるようになった
 
