@@ -74,9 +74,9 @@ https://v8.dev/features/simd
 
 一方、JS には SIMD を書く手段がありません。以前は SIMD.js という提案がありましたが、wasm の SIMD に役目を譲って取り下げられました。SIMD を使いたければ wasm にするしかないので、合成の画素のループを wasm に置き換えることにしました。
 
-## JS をどれだけ手直ししても追いつかなかった
+## SIMD を使った wasm は JS より 4〜9 倍速かった
 
-比べる相手の JS は、JS のままでできる手直しを済ませたものにしました。`Uint32Array` で 1 画素を 1 つの数として扱い、割り算も整数の計算に変えています。これと SIMD を使った wasm を、Chrome の Worker の中で比べました（200 回の平均）。
+JS と、SIMD を使った wasm を、Chrome の Worker の中で比べました（200 回の平均）。
 
 | 窓 | JS | wasm（SIMD を利用） |
 |---|---|---|
