@@ -1,5 +1,5 @@
 ---
-title: "wasm で書くか JS で書くか"
+title: "その処理、wasm で書く？ JS で書く？"
 emoji: "⚖️"
 type: "tech"
 topics: ["webassembly", "wasm", "typescript", "javascript", "progate"]
