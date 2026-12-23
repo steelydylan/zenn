@@ -3,7 +3,7 @@ title: "その処理 wasm で書く？ JS で書く？"
 emoji: "⚖️"
 type: "tech"
 topics: ["webassembly", "wasm", "typescript", "javascript", "progate"]
-published: false
+published: true
 publication_name: "progate"
 ---
 
