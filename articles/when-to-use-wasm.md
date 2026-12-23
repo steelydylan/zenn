@@ -37,7 +37,7 @@ https://mrale.ph/blog/2018/02/03/maybe-you-dont-need-rust-to-speed-up-your-js.ht
 
 私たちも、JS で書いていた画面の描画の処理を wasm に置き換えたことがあります。そのときに分かったことから書いていきます。
 
-## 画面の合成を wasm にする
+## 画面の合成で比べてみる
 
 ### 画面の合成を速くしたい
 
