@@ -76,7 +76,7 @@ https://v8.dev/features/simd
 
 一方、JS には SIMD を書く手段がありません。以前は SIMD.js という提案がありましたが、wasm の SIMD に役目を譲って取り下げられました。SIMD を使いたければ wasm にするしかないので、合成の画素のループを wasm に置き換えることにしました。
 
-### SIMD を使った wasm は JS より 4〜9 倍速い
+### 合成の処理だけを比べると、wasm が 4〜9 倍速い
 
 JS と、SIMD を使った wasm を、Chrome の Worker の中で 200 回ずつ動かして、平均を比べました。
 
