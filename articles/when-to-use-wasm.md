@@ -208,6 +208,8 @@ int32 や uint8 は 3 倍近く速くなりましたが、float64 は変わら�
 
 差が出た理由の 1 つは、1 回の命令でまとめて計算できる数だと考えています。128 ビットには、int32 なら 4 個、uint8 なら 16 個載りますが、float64 は 2 個しか載りません。まとめられる数が少ないぶん、SIMD の効きも小さくなります。それに 100 万要素もあると、計算よりメモリの読み書きのほうに時間がかかっている可能性もあります。
 
+![128 ビットには uint8 なら 16 個、int32 なら 4 個、float64 なら 2 個が載る](/images/when-to-use-wasm/simd-lanes.png)
+
 float64 から int32 への変換が遅くなった理由は、この数字だけでは分かりませんでした。wasm にも変換用の SIMD の命令はあるのですが、コンパイラが組み立てたコードが、1 個ずつ変換するより重くなってしまったのかもしれません。
 
 https://developer.mozilla.org/en-US/docs/WebAssembly/Reference/SIMD/conversion/trunc_sat_f64x2_s_zero
@@ -346,6 +348,8 @@ view[0] = 255;
 - wasm を呼ぶのは 1 画素ごとではなく、1 行ごと
 - 合成先の画面は最初から wasm のリニアメモリに置き、合成の結果を JS 側の別のバッファーへ写し戻さない
 - 窓の画素は JS 側に置いたまま、重ねる 1 行だけを wasm のメモリへ写す
+
+![窓の画素は JS 側に置いたまま、1 行だけを wasm のメモリの作業場へ写し、wasm の中で合成先の画面に混ぜる](/images/when-to-use-wasm/memory-boundary.png)
 
 ```ts
 blend(offset: number, row: Uint8Array) {
